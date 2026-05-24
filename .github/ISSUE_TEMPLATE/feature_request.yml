@@ -1,0 +1,12 @@
+name: Feature request
+description: Propose a roadmap capability
+title: "feat: "
+labels: ["roadmap"]
+body:
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Describe the capability, safety boundaries, test plan, and documentation updates.
+    validations:
+      required: true

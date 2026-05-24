@@ -1,0 +1,54 @@
+{
+  "scenario": "Wadi Al-Nur flash flood drill",
+  "hazard_sources": [
+    {
+      "id": "rain-gauge-wn-1",
+      "type": "rainfall",
+      "area": "Wadi Al-Nur"
+    },
+    {
+      "id": "level-bridge-3",
+      "type": "water_level",
+      "area": "Wadi Al-Nur"
+    },
+    {
+      "id": "plume-sim-piz",
+      "type": "industrial_plume",
+      "area": "Port Industrial Zone"
+    }
+  ],
+  "observations": [
+    {
+      "source_id": "rain-gauge-wn-1",
+      "type": "rainfall",
+      "value_mm_h": 58,
+      "quality": "synthetic"
+    },
+    {
+      "source_id": "level-bridge-3",
+      "type": "water_level",
+      "value_m": 2.8,
+      "quality": "synthetic"
+    },
+    {
+      "source_id": "plume-sim-piz",
+      "type": "industrial_plume",
+      "ppm": 9,
+      "quality": "synthetic"
+    }
+  ],
+  "areas": [
+    {
+      "id": "area-wn",
+      "name": "Wadi Al-Nur",
+      "polygon": "synthetic-demo"
+    }
+  ],
+  "templates": {
+    "en": "EXERCISE: Flash-flood drill for {area}. Move to higher ground in the simulation.",
+    "ar": "تمرين: محاكاة فيضان مفاجئ في {area}. انتقل إلى منطقة مرتفعة ضمن التمرين.",
+    "ur": "EXERCISE: {area} کے لیے سیلابی مشق۔",
+    "tl": "EXERCISE: Drill sa pagbaha para sa {area}.",
+    "ml": "EXERCISE: {area} വെള്ളപ്പൊക്ക അഭ്യാസം."
+  }
+}

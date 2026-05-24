@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Wsh7Ash/intidhar/schemas/event.schema.json",
+  "title": "Intidhar Synthetic Event",
+  "type": "object",
+  "required": [
+    "id",
+    "timestamp",
+    "synthetic",
+    "provenance",
+    "payload"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "synthetic": {
+      "const": true
+    },
+    "provenance": {
+      "type": "string",
+      "minLength": 1
+    },
+    "quality_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "payload": {
+      "type": "object"
+    }
+  }
+}

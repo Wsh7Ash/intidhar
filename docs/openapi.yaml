@@ -1,0 +1,81 @@
+openapi: "3.1.0"
+info:
+  title: "Intidhar API"
+  version: "0.1.0"
+  description: "Sandbox-first geospatial hazard alerting and emergency drill coordination."
+servers:
+  -
+    url: "http://localhost:8000"
+paths:
+  /health:
+    get:
+      summary: "Health check"
+      responses:
+        200:
+          description: "OK"
+  /api/v1/summary:
+    get:
+      summary: "MVP summary"
+      responses:
+        200:
+          description: "Project summary"
+  /api/v1/samples:
+    get:
+      summary: "Synthetic sample data"
+      responses:
+        200:
+          description: "Sample data"
+  /api/v1/demo/run:
+    post:
+      summary: "Run deterministic synthetic demo"
+      responses:
+        200:
+          description: "Demo result"
+  /v1/observations/mock:
+    post:
+      summary: "Mock adapter for POST /v1/observations/mock"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/hazards/current:
+    get:
+      summary: "Mock adapter for GET /v1/hazards/current"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/alerts:
+    post:
+      summary: "Mock adapter for POST /v1/alerts"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/alerts/{id}/evaluate:
+    post:
+      summary: "Mock adapter for POST /v1/alerts/{id}/evaluate"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/alerts/{id}/approve-drill:
+    post:
+      summary: "Mock adapter for POST /v1/alerts/{id}/approve-drill"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/alerts/{id}/simulate-publish:
+    post:
+      summary: "Mock adapter for POST /v1/alerts/{id}/simulate-publish"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/drills:
+    post:
+      summary: "Mock adapter for POST /v1/drills"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/drills/{id}/timeline:
+    get:
+      summary: "Mock adapter for GET /v1/drills/{id}/timeline"
+      responses:
+        200:
+          description: "Synthetic mock response"

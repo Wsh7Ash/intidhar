@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Intidhar MVP</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <strong>Intidhar</strong>
+      <span>Sandbox-first geospatial hazard alerting and emergency drill coordination.</span>
+    </div>
+    <button id="locale-toggle" type="button">العربية</button>
+  </header>
+  <main>
+    <section class="banner" id="banner">EXERCISE / تمرين - DRILL MODE ONLY</section>
+    <section class="grid">
+      <article>
+        <h1 data-i18n="overview">Mission Overview</h1>
+        <p id="tagline">Sandbox-first geospatial hazard alerting and emergency drill coordination.</p>
+        <dl id="counts"></dl>
+      </article>
+      <article>
+        <h2 data-i18n="demo">Demo Run</h2>
+        <button id="run-demo" type="button" data-i18n="run">Run synthetic demo</button>
+        <pre id="demo-output">Waiting for local API...</pre>
+      </article>
+      <article>
+        <h2 data-i18n="contracts">API Contracts</h2>
+        <ul id="endpoint-list"></ul>
+      </article>
+      <article>
+        <h2 data-i18n="safety">Safety Boundary</h2>
+        <p>EXERCISE / تمرين - DRILL MODE ONLY</p>
+      </article>
+    </section>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Segoe UI, Arial, sans-serif; background: #f6f7f9; color: #16202a; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.25rem; background: #12202f; color: #fff; }
+.topbar div { display: grid; gap: .2rem; }
+.topbar span { color: #cbd5df; font-size: .9rem; }
+button { border: 0; border-radius: 6px; background: #0f766e; color: white; padding: .65rem .9rem; font-weight: 700; cursor: pointer; }
+main { max-width: 1180px; margin: 0 auto; padding: 1rem; }
+.banner { border-left: 6px solid #b42318; background: #fff1f0; color: #7a271a; font-weight: 800; padding: .9rem 1rem; margin: 1rem 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; align-items: stretch; }
+article { background: white; border: 1px solid #d9e1e8; border-radius: 8px; padding: 1rem; min-width: 0; }
+h1, h2 { margin-top: 0; letter-spacing: 0; }
+pre { overflow: auto; background: #0b1220; color: #d8f3dc; padding: .8rem; border-radius: 6px; min-height: 12rem; }
+dl { display: grid; grid-template-columns: 1fr auto; gap: .4rem .8rem; }
+ul { padding-inline-start: 1.2rem; }
+[dir="rtl"] .banner { border-left: 0; border-right: 6px solid #b42318; }
